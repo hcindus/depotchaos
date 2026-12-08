@@ -5,3 +5,4 @@ enrich_last_run.json
 enrich_log.json
 enrich_run*.log
 depot_chaos_demo.db
+unified_demo.db
